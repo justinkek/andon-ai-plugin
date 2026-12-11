@@ -1,0 +1,19 @@
+{
+	"name": "andon-ai-plugin",
+	"version": "0.1.0",
+	"description": "One format for calling for help when you are stuck.",
+	"displayName": "andon-ai-plugin",
+	"author": {
+		"name": "Justin Kek",
+		"email": "justinkekjq@gmail.com"
+	},
+	"license": "MIT",
+	"pi": {
+		"extensions": [
+			"./distributions/pi/src/index.ts"
+		],
+		"skills": [
+			"./distributions/pi/skills"
+		]
+	}
+}

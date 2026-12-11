@@ -1,0 +1,10 @@
+{
+	"name": "andon-ai-plugin",
+	"version": "0.1.0",
+	"description": "One format for calling for help when you are stuck.",
+	"hooks": "./hooks/hooks.json",
+	"interface": {
+		"displayName": null,
+		"shortDescription": "One format for calling for help when you are stuck."
+	}
+}

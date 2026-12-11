@@ -1,0 +1,15 @@
+{
+	"name": "andon-ai-plugin",
+	"description": "One format for calling for help when you are stuck.",
+	"owner": {
+		"name": "Justin Kek",
+		"email": "justinkekjq@gmail.com"
+	},
+	"plugins": [
+		{
+			"name": "andon-ai-plugin",
+			"source": "./distributions/claude",
+			"description": "One format for calling for help when you are stuck."
+		}
+	]
+}

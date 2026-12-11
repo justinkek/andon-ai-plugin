@@ -1,0 +1,22 @@
+{
+	"name": "andon-ai-plugin",
+	"version": "0.1.0",
+	"description": "One format for calling for help when you are stuck.",
+	"author": {
+		"name": "Justin Kek",
+		"email": "justinkekjq@gmail.com"
+	},
+	"license": "MIT",
+	"repository": "justinkek/andon-ai-plugin",
+	"ai-plugin-sdk": {
+		"version": "0.15.1"
+	},
+	"ships": [
+		"rules"
+	],
+	"hooks": {
+		"session_start": [
+			"load-rules.sh"
+		]
+	}
+}

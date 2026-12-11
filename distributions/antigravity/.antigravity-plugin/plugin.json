@@ -1,0 +1,11 @@
+{
+	"name": "andon-ai-plugin",
+	"version": "0.1.0",
+	"description": "One format for calling for help when you are stuck.",
+	"author": {
+		"name": "Justin Kek",
+		"email": "justinkekjq@gmail.com"
+	},
+	"license": "MIT",
+	"repository": "https://github.com/justinkek/andon-ai-plugin"
+}

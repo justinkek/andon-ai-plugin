@@ -1,0 +1,16 @@
+{
+	"name": "andon-ai-plugin",
+	"interface": {
+		"displayName": "andon-ai-plugin",
+		"shortDescription": "One format for calling for help when you are stuck."
+	},
+	"plugins": [
+		{
+			"name": "andon-ai-plugin",
+			"source": {
+				"source": "local",
+				"path": "./distributions/codex"
+			}
+		}
+	]
+}
